@@ -26,3 +26,17 @@ EventEase is an Android application developed using Java and XML. It helps stude
 
 ## Developer
 Student Project – Mobile Application Development (CDE-315)
+
+## Screenshots
+
+### Events Screen
+![event scr](screenshots/event%20scr.png)
+
+### Event Details
+![event detail](screenshots/event%20detail.png)
+
+### Registration Form
+![register](screenshots/register.png)
+
+### Confirmation Screen
+![confirmation](screenshots/confirmation.png)
