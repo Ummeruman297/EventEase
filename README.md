@@ -40,3 +40,18 @@ Student Project – Mobile Application Development (CDE-315)
 
 ### Confirmation Screen
 ![confirmation](screenshots/confirmation.png)
+## How to Run the Project
+
+1. Install Android Studio.
+2. Clone or download this repository.
+3. Open the project in Android Studio.
+4. Wait for Gradle Sync to complete.
+5. Connect an Android device or start an emulator.
+6. Click the Run button to launch EventEase.
+
+## Requirements
+
+- Android Studio
+- Android SDK
+- Java
+- Android Emulator or Android Device
